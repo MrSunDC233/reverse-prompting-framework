@@ -1,2 +1,24 @@
-# reverse-prompting-framework
-The biggest bug is misunderstanding.  最大的Bug，源于认知偏差。
+# Reverse Prompting Framework
+
+> **最大的问题，源于认知偏差。**
+> **The biggest bug is misunderstanding.**  
+
+[中文](#中文) | [EN-US](#english)
+
+## 中文
+
+当你在同大模型进行合作，看似顺畅却出现种种问题。
+向大模型提出辅助决策，看似侃侃而谈，仔细一问却发现它根本不了解情况。
+很多时候，这是因为双方的认知尚未对齐。在你的提示词中加入**Reverse Prompting Framework(RPF)**元素，让大模型辅助你对任务进行结构化的梳理，对齐认知。即使模型对任务原先没有任何了解，也可以给出像样的idea。
+
+**注意**：需要模型支持长思考。
+
+## English
+
+Things seemed smooth and under control, until hidden flaws emerged, leaving you utterly blindsided?
+Asked the model for decision support, and it spoke with authority, only for you to realize it didn't understand your context?
+In most cases, this happens because of the **inproperly**(Wait, isn't that misspelled? Doesn't it look a bit odd? Well, that's exactly what misaligned logic feels like!) aligned cognition of the model. By incorporating the **Reverse Prompting Framework(RPF)** into your prompts, you empower the model to structurally organize the task and align its logic with yours. Even if the model initially knows nothing about your domain, it can still present solid and non-hallucinated insights.
+
+**Note**: An RPF prompt requires a Thinking model to work better.
+
+P.S. I'm just a high school student learning in a non-English environment, so please feel free to submit an issue about it! I will fix it.
